@@ -1,0 +1,26 @@
+
+Author - Sithil Rathnayaka
+Date - 02/08/2026
+
+===== Library Management System =====
+
+## Explanation
+This is a simple python login system for a Library Management System.
+Users can login using a username and password.If the credentials are correct, 
+the dashboard is displayed.otherwise, an error message is shown.
+
+##Features
+- User login 
+- Username and password authenticaion
+- Dashboard display
+- Error message or invalid login
+
+## Requirements
+- python 3
+
+## How to run
+1. Open the web browswer
+2. Search the website name
+3. Open the website
+4. Run 
+
